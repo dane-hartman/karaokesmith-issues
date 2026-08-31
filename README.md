@@ -6,7 +6,7 @@ This is the public issue tracker for [KaraokeSmith](https://karaokesmith.com), a
 
 Use **Help → Report a Problem…** inside the app — it automatically bundles your logs and system info into a pre-filled issue.
 
-Or [open an issue manually](https://github.com/dane-hartman/karaokesmith-issues/issues/new) and include:
+Or [open an issue manually](https://github.com/dane-hartman/karaokesmith-app/issues/new) and include:
 - What you were doing when the problem occurred
 - Your GPU and Windows version
 - Any error messages you saw
